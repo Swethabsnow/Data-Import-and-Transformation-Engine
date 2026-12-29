@@ -34,7 +34,7 @@ A data import solution that loads computer records from a CSV file into ServiceN
 
 | Item | Details |
 |---|---|
-| Project | 12: Data Import and Transformation Engine |
+| Project | Data Import and Transformation Engine |
 | Category | Platform |
 | Level | Intermediate |
 | Platform | ServiceNow Personal Developer Instance (PDI) |

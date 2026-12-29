@@ -38,8 +38,8 @@ A data import solution that loads computer records from a CSV file into ServiceN
 | Category | Platform |
 | Level | Intermediate |
 | Platform | ServiceNow Personal Developer Instance (PDI) |
-| Author | YOUR NAME |
-| ServiceNow release | YOUR RELEASE |
+| Author | Swetha |
+| ServiceNow release | Australia |
 | Repository | `servicenow-project-12-data-import-engine` |
 
 ## Business problem

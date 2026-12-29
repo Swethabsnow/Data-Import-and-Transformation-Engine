@@ -317,9 +317,7 @@ These tasks can also be created as GitHub Issues.
 - Email matching takes the first user found
 - Direct CMDB transforms skip IRE identification
 
-### Future work
 
-Start only after all MVP tests pass. Add one improvement that addresses a limitation below.
 
 ## Repository structure
 
@@ -336,6 +334,4 @@ Start only after all MVP tests pass. Add one improvement that addresses a limita
 └── original-source/ Original course material
 ```
 
-## Disclaimer
 
-This is an academic learning project built from course starter material in a ServiceNow PDI. It is not a production or client deployment. ServiceNow is a trademark of ServiceNow, Inc.
